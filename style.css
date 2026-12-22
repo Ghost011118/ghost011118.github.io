@@ -1,4 +1,4 @@
-@font-face{font-family:ResumeKai;src:url(fonts/resume.woff2) format('woff2');font-display:swap}
+@font-face{font-family:ResumeKai;src:url(fonts/resume-2.woff2) format('woff2');font-display:swap}
 @font-face{font-family:JB;src:url(fonts/mono.woff2) format('woff2');font-display:swap}
 :root{--kai:"TsangerJinKai02","仓耳今楷02",ResumeKai,"Songti SC",KaiTi,serif;--code:JB,Consolas,monospace;--blue:#1b365d;--muted:#504e49;--light:#6b6a64;--rule:1px solid #e5e3d8}
 *{box-sizing:border-box}

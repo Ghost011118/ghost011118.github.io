@@ -6,8 +6,8 @@
 <meta name="description" content="王运康，Agent 工程师。多智能体研发协作、企业 AI 网关、采购系统与智能对账。">
 <title>王运康 | Agent 工程师</title>
 <link rel="icon" href="data:,">
-<link rel="preload" href="fonts/resume.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="preload" href="fonts/resume-2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=6">
 </head><body><main>
 <header>
 <div class="overline"><span>AGENT ENGINEERING · 2026.12</span><span>WANG YUNKANG · RESUME</span></div>
@@ -27,10 +27,10 @@
 <div><time>2026.07 – 至今</time><div><h3>采购系统与 Agent 工程</h3><p>将任务编排、工具调用和执行验证引入采购研发，处理跨模块变更与并发一致性问题。</p></div></div></div></section>
 <section><small>03 · SELECTED WORK</small><h2>Agent 与 AI 项目</h2>
 <p class="sub">从研发团队的协作工具，到采购业务中的单据核验与商品匹配。</p>
-<article><div class="line"><div><h3>采购研发多 Agent 协作</h3><p>任务规划、上下文管理与执行验证</p></div><span class="tag">Agent 编排</span></div><dl><dt>场景</dt><dd>多人同时收货时，订单汇总可能被较早读到的结果覆盖。改造涉及收货接口、订单明细与库存回写，任何一处遗漏都可能造成账实不符。</dd><dt>实现</dt><dd>通过 MCP 查询代码知识图谱，追踪调用链和实际写入点。将影响分析、开发与审查分配给不同 Agent，用 JSON Schema 约束输入与验收结果。</dd><dt>恢复与验证</dt><dd>保存任务进度、代码版本和待决问题。中断后核对提交，按变更范围恢复任务。独立审查时重点复核重复请求、交错写入和事务回滚。</dd></dl><p class="stack"><span>STACK</span>MCP · JSON Schema · Git Worktree · Agent Skills</p></article>
+<article><div class="line"><div><h3>采购研发多 Agent 协作</h3><p>任务规划、上下文管理与执行验证</p></div><span class="tag">Agent 编排</span></div><dl><dt>场景</dt><dd>多人同时收货时，订单汇总可能被较早读到的结果覆盖。改造涉及收货接口、订单明细与库存回写，任何一处遗漏都可能造成账实不符。</dd><dt>任务编排</dt><dd>通过 MCP 查询代码知识图谱，追踪收货接口到库存回写的调用链。按依赖分配影响分析、实现与独立审查任务，用 JSON Schema 定义任务输入、修改范围与验收条件。</dd><dt>恢复与验证</dt><dd>按任务记录上下文与代码版本。中断后比对 Git 提交，只重跑受变更影响的步骤。独立审查时分别核验重复请求、并发写入和事务回滚后的订单汇总与收货明细。</dd></dl><p class="stack"><span>STACK</span>MCP · JSON Schema · Git Worktree · Agent Skills</p></article>
 <article><div class="line"><div><h3>企业 AI 网关与工具管理</h3><p>统一模型接入与团队能力发布</p></div><span class="tag">AI 平台</span></div><dl><dt>模型接入</dt><dd>使用 TypeScript 实现兼容 Responses 与 Chat Completions 的模型入口，保留客户端工具定义和调用参数，支持 SSE 流式响应。</dd><dt>版本管理</dt><dd>分离个人与团队共享的 Agent、Skill 和 Prompt。管理员审核提交时的内容快照，再发布获批版本，避免个人后续修改直接影响团队。</dd></dl><p class="stack"><span>STACK</span>TypeScript · Node.js · SSE</p></article>
 <article><div class="line"><div><h3>采购智能对账与商品语义匹配</h3><p>订单、入库单与发票的跨系统核验</p></div><span class="tag">语义检索</span></div><dl><dt>数据处理</dt><dd>牵头设计对账模块，用 OCR 提取票据字段，关联采购与财务记录，识别缺票、超期和金额不一致的单据。</dd><dt>商品匹配</dt><dd>针对同一商品在不同系统中名称、规格与单位不一致的问题，先通过向量检索筛选相似候选，再结合大模型核对包装规格和计量单位。</dd></dl><p class="stack"><span>STACK</span>Spring AI · Chroma · OCR · 余弦相似度</p></article>
-</section><section class="jobs"><small>04 · EXPERIENCE</small><h2>工作经历</h2><article><div class="line"><h3>开心邻里</h3><time>2026.07 – 至今</time></div><dl><dt>整体重构</dt><dd>重构采购计划生成、确认、自动下单和物流回传流程。通过条件更新防止重复领取任务，为通知失败增加补偿与监控。</dd><dt>数据迁移</dt><dd>将采购计划和订单从 MySQL 分批迁至 PostgreSQL，逐店核对金额、收货数量与库存流水，支持失败批次单独重跑。</dd><dt>性能调优</dt><dd>使用 JFR 定位批量写入的参数绑定热点，复用 SQL 模板并直接绑定字段，减少临时对象分配。通过分区裁剪与复合索引缩小多门店查询范围。</dd><dt>并发收货</dt><dd>对收货明细加行锁，更新订单汇总时校验版本号，避免并发操作覆盖已提交的数量。通过批量申请事务级锁减少网络往返。</dd><dt>发票核验</dt><dd>处理 1688 一单多票，逐页核对发票、商品明细和附件，防止漏票时误报成功。按门店与订单号批量匹配拼多多发票供应商。</dd></dl></article>
+</section><section class="jobs"><small>04 · EXPERIENCE</small><h2>工作经历</h2><article><div class="line"><h3>开心邻里</h3><time>2026.07 – 至今</time></div><dl><dt>整体重构</dt><dd>重构采购计划生成、确认、自动下单和物流回传流程。通过条件更新防止重复领取任务，为通知失败增加补偿与监控。</dd><dt>异构迁移</dt><dd>负责采购核心数据从 MySQL 向 PostgreSQL 迁移。按门店分批导入，支持失败批次幂等重放，逐店核对订单金额、收货明细与库存流水，定位新旧系统间的数据差异。</dd><dt>JVM 调优</dt><dd>通过 JFR 分析线上 CPU 告警，定位批量写入时的参数绑定和对象分配热点。复用 SQL 模板并直接绑定 JDBC 参数，在保留事务边界的同时减少重复解析和临时对象分配。</dd><dt>SQL 与索引</dt><dd>结合执行计划优化多门店在途库存查询与导出，按门店裁剪订单分区。为订单搜索同步任务建立复合索引，缩小增量扫描范围。</dd><dt>并发与事务</dt><dd>对收货明细加行锁，更新订单汇总时校验版本号，避免并发写入相互覆盖。用一条 SQL 批量申请事务级锁，减少网络往返，事务结束时由数据库释放锁。</dd><dt>发票核验</dt><dd>按首次成交时间补查 1688 订单，逐页校验发票、商品明细与附件的对应关系，防止部分入库被误判为整单同步成功。按门店和订单号批量匹配拼多多供应商，保留全部候选。</dd></dl></article>
 <article><div class="line"><h3>广州小迈科技有限公司</h3><time>2024.09 – 2026.04</time></div><dl><dt>微服务研发</dt><dd>参与需求梳理和技术方案设计，负责 Java 微服务开发、接口联调、线上问题排查与版本发布。</dd><dt>应用优化</dt><dd>为 AI 对话服务引入 Redis 缓存，降低重复请求的 Token 开销。结合多线程和缓存优化健康管理平台的批量数据推送。</dd></dl></article>
 </section><section><small>05 · SKILLS</small><h2>专业技能</h2><div class="skills"><div><h3>Agent 工程</h3><p>任务拆分、MCP 工具调用、上下文管理、异常恢复与独立验证。</p></div><div><h3>大模型应用</h3><p>Spring AI、OCR、Chroma 向量检索、商品语义匹配。</p></div><div><h3>服务端开发</h3><p>Java、Python、TypeScript、Spring Boot、MyBatis、JDBC、线程池、事务与幂等。</p></div><div><h3>数据库与中间件</h3><p>PostgreSQL、MySQL、Redis、RocketMQ、Elasticsearch、执行计划分析与索引调优。</p></div></div></section>
 <section><small>06 · EDUCATION</small><h2>教育经历</h2>
