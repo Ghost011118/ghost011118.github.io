@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="王运康，Agent 工程师。多智能体协作、AI 网关、语义检索与采购系统研发。">
+<meta name="theme-color" content="#f8f7f2">
+<title>王运康 · Agent Engineer</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><a class="brand" href="#top"><img src="mark.svg" alt="" width="35" height="35">Wang Yunkang</a>
+<nav><a href="#work">项目</a><a href="#experience">经历</a><a href="#contact">联系</a></nav>
+<a class="git" href="https://github.com/Ghost011118">GitHub ↗</a></header>
+<main>
+<section class="hero">
+<div class="bio">
+<div class="eyebrow"><i></i> AI AGENT ENGINEER</div>
+<h1>王运康<span>.</span></h1>
+<div class="english">Wang Yunkang</div>
+<p>我做智能体和企业应用，关注多 Agent 如何拆分任务、调用工具、从中断中恢复，以及如何验证每一次交付。</p>
+<div class="actions"><a href="#work" class="primary">浏览项目 <span>↓</span></a><a class="pdf" href="resume.pdf" download="王运康-Agent工程师.pdf">下载简历 <small>PDF</small> ↘</a></div>
+</div>
+<figure><canvas id="art" width="1100" height="1000" aria-label="由连续线环组成的三叶结，代表多智能体协作"></canvas>
+<div class="legend"><span>FIG. 01　/　ORCHESTRATION</span><button id="turn" aria-label="旋转图形" title="旋转图形">↻</button></div></figure>
+</section>
+<section id="work" class="block">
+<div class="title"><h2>精选项目</h2><div>01 / SELECTED WORK</div></div>
+<article class="feature">
+<div class="story">
+<div class="eyebrow"><i></i> 01　/　AGENT ENGINEERING</div>
+<h3>多 Agent 研发协作</h3>
+<p>一次采购收货改造，可能同时影响订单、库存与异常补偿。怎样让不同的 Agent 分工，又能在同一份代码上核对结果？</p>
+<p class="hint">选择右侧步骤，查看一次任务如何推进。</p>
+<div class="tags">MCP　/　JSON Schema　/　Git Worktree</div>
+</div>
+<div class="steps">
+<details open><summary><em>01</em>任务规划</summary><p>先列出收货、库存回写和异常补偿之间的依赖，再把影响分析、实现和审查分给不同 Agent。每项任务都写清修改范围与验收条件。</p></details>
+<details><summary><em>02</em>上下文管理</summary><p>把需求、代码版本、已做的决定和待解决的问题整理成共享记录。每个 Agent 只接收当前任务所需的代码与约束。</p></details>
+<details><summary><em>03</em>工具调用</summary><p>通过 MCP 查询代码知识图谱，从收货接口追踪到库存写入点，再读取相关方法，确定哪些业务场景会受到影响。</p></details>
+<details><summary><em>04</em>异常恢复</summary><p>遇到中断时记录最后完成的步骤。恢复后先检查分支和代码变化，只复用仍有效的结果，再继续受影响的任务。</p></details>
+<details><summary><em>05</em>执行验证</summary><p>让独立 Agent 在同一提交上复核重复请求、并发更新和事务回滚。分别记录代码验证、部署状态与实际业务结果。</p></details>
+</div>
+</article>
+<div class="list">
+<article><em>02</em><div><h3>企业 AI 网关</h3><p>让不同研发工具共用模型入口。保留工具参数与流式响应，通过角色授权和版本审核管理共享的 Agent、Skill 与 Prompt。</p></div><small>TypeScript · SSE</small></article>
+<article><em>03</em><div><h3>采购智能对账与语义匹配</h3><p>同一商品在发票和采购单上的名称、规格与单位常常不同。先用 OCR 提取票据字段，再结合向量检索与大模型匹配商品，筛出金额差异与缺票记录。</p></div><small>Spring AI · Chroma · OCR</small></article>
+<article><em>04</em><div><h3>采购系统重构与性能调优</h3><p>从采购计划、下单、物流到门店收货，逐步迁移业务数据。用 JFR 分析批量写入中的对象分配，结合分区裁剪与复合索引减少无关扫描。</p></div><small>Java · PostgreSQL · JFR</small></article>
+<article><em>05</em><div><h3>电商发票核验与同步</h3><p>处理一笔订单对应多张发票的情况，逐页核对票据、商品明细与附件。对不同平台的订单按门店和订单号匹配候选供应商。</p></div><small>Spring Boot · SQL</small></article>
+</div>
+</section>
+<section class="block" id="experience">
+<div class="title"><h2>工作与教育</h2><div>02 / EXPERIENCE</div></div>
+<div class="timeline"><article><time>2026.07 — 至今</time><h3>开心邻里</h3><p>主导采购系统重构，将多 Agent 协作与 AI 网关用于研发流程，负责业务迁移、并发一致性与性能优化。</p></article>
+<article><time>2024.09 — 2026.04</time><h3>广州小迈科技有限公司</h3><p>参与微服务设计与开发，利用 Redis 缓存减少重复模型调用，优化批量数据推送与接口响应。</p></article>
+<article><time>2025 年毕业</time><h3>江西财经大学</h3><p>软件工程 · 本科</p></article></div>
+</section>
+<section id="contact"><div class="eyebrow"><i></i> 03 / CONTACT</div><h2>聊聊你的项目。</h2><a href="mailto:295635438@qq.com">295635438@qq.com ↗</a><a href="https://github.com/Ghost011118">GitHub ↗</a></section>
+</main>
+<footer>© Wang Yunkang <a href="#top">回到顶部 ↑</a></footer>
+</body></html>
