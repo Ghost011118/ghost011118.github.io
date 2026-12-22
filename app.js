@@ -4,12 +4,6 @@ const group=(el,items,show,initial=0)=>{
  el.hidden=false;
  select(initial);
 };
-const filters=document.querySelector('.filters');
-const buttons=[...filters.querySelectorAll('button')];
-group(filters,buttons,index=>{
- const kind=buttons[index].dataset.filter;
- document.querySelectorAll('#projects article').forEach(a=>a.hidden=kind!=='all'&&a.dataset.kind!==kind)
-});
 const stages=document.querySelector('.steps');
 const panels=[...document.querySelectorAll('#panels section')];
 const stepButtons=panels.map((p,i)=>{
@@ -37,3 +31,10 @@ group(demo,[...demo.querySelectorAll('button')],guard=>{
  title.textContent='订单汇总 '+state.qty+' 件　·　明细合计 5 件';
  out.replaceChildren(title,document.createTextNode(retried?'乙提交时发现版本已变化，按最新数量重新计算，保留甲已提交的 3 件。':'乙仍按最初读到的 0 件计算，写入 2 件，覆盖了甲的 3 件。'));
 },1);
+
+for(const b of document.querySelectorAll('[data-open]')){
+ const modal=document.getElementById('project'+b.dataset.open);
+ b.setAttribute('aria-haspopup','dialog');
+ b.onclick=()=>{modal.showModal();modal.scrollTop=0};
+ modal.onclick=e=>{if(e.target===modal)modal.close()};
+}

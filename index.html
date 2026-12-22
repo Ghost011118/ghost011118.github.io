@@ -10,25 +10,40 @@
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
+
 <body id="top">
-<header><div class="wrap top">
-<a class="brand" href="#top">王运康 <span>Wang Yunkang</span></a>
-<nav aria-label="主导航"><a href="#work">项目</a><a href="#experience">经历</a><a href="#skills">技能</a><a href="mailto:295635438@qq.com">联系</a></nav>
-<a class="pdf" href="resume.pdf" download="王运康-Agent工程师.pdf">下载简历 <b>↓</b></a>
-</div></header>
+<header><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="30" height="30" alt="">王运康</a>
+<nav><a href="#work">项目</a><a href="#about">经历</a><a href="#contact">联系</a></nav>
+<a class="pdf" href="resume.pdf" download="王运康-Agent工程师.pdf">下载简历 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a></div></header>
 <main class="wrap">
-<section id="profile">
-<h1>Agent 工程师</h1>
-<p>我做供应链 AI 应用，主导采购系统重构。我的工作包括多智能体协作、模型网关、票据识别与商品语义匹配。</p>
-<div class="links"><a href="mailto:295635438@qq.com">295635438@qq.com ↗</a><a href="https://github.com/Ghost011118">GitHub ↗</a></div>
+<section class="intro">
+<div><h1>Agent Engineer<span>.</span></h1><p>专注多智能体协作、企业 AI 与供应链系统。</p></div>
+<a class="ext" href="https://github.com/Ghost011118">GitHub <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></a>
 </section>
-<section id="work">
-<div class="head"><h2>项目实践</h2><div class="filters" aria-label="筛选项目" role="group" hidden>
-<button data-filter="all" aria-pressed="true">全部</button><button data-filter="ai" aria-pressed="false">Agent 与 AI</button><button data-filter="engineering" aria-pressed="false">系统工程</button></div></div>
-<div id="projects">
-<article data-kind="ai" class="first">
+<section id="work" aria-label="精选项目">
+<button class="feature" data-open="1">
+<span class="copy"><small>精选案例　/　CASE STUDY</small>
+<strong>多 Agent 研发协作</strong>
+<span class="description">用一次并发收货改造，展示智能体如何分工、调用工具并验证结果。</span>
+<span class="cta">查看案例 <span>→</span></span></span>
+<span class="flow" aria-hidden="true">
+<svg viewBox="0 0 500 268" class="roads" preserveAspectRatio="none">
+<path d="M89 134H167Q183 134 183 118V60Q183 44 199 44H282M89 134H282M89 134H167Q183 134 183 150V208Q183 224 199 224H282M282 44H365Q381 44 381 60V118Q381 134 397 134H450M282 134H450M282 224H365Q381 224 381 208V150Q381 134 397 134H450"/>
+<path class="route" d="M89 134H167Q183 134 183 118V60Q183 44 199 44H365Q381 44 381 60V118Q381 134 397 134H450"/>
+</svg><span class="node root"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v8q0 5 6 5v4m6-17v8q0 5-6 5M3 4h6M15 4h6"/></svg>任务规划</span><span class="node up"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg>影响分析</span><span class="node mid"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>代码实现</span><span class="node down"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z M7 9l3 3-3 3m6 0h4"/></svg>独立审查</span><span class="node end"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11v1a9 9 0 1 1-4-7.5M8 11l4 4 10-11"/></svg>验收</span></span></button><div class="duo"><button class="tile" data-open="2"><span class="symbol"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg></span><span><strong>企业 AI 网关</strong><span class="sub">统一模型接入、流式响应与工具权限。</span></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></button><button class="tile" data-open="3"><span class="symbol"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h10l4 4v16H5z M14 2v6h5M9 12h6m-6 4h4"/></svg></span><span><strong>采购智能对账</strong><span class="sub">用 OCR 与向量检索匹配跨系统商品。</span></span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></button></div><div class="label"><h2>系统工程</h2><span>ENGINEERING</span></div><button class="row" data-open="4"><small>01</small><strong>采购系统重构与数据迁移</strong><span>Java　/　PostgreSQL</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></button><button class="row" data-open="5"><small>02</small><strong>性能调优与并发收货</strong><span>JFR　/　并发演示</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></button><button class="row" data-open="6"><small>03</small><strong>电商发票核验与同步</strong><span>Spring Boot　/　SQL</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></button></section>
+<section id="about">
+<div class="label"><h2>经历与技能</h2><span>BACKGROUND</span></div>
+<div class="columns"><div>
+<h3>开心邻里 <time>2026.07 — 至今</time></h3><p>主导采购系统重构，将多 Agent 协作与 AI 网关用于团队研发。</p>
+<h3>广州小迈科技有限公司 <time>2024.09 — 2026.04</time></h3><p>开发微服务，优化 AI 对话缓存与批量数据推送。</p>
+<h3>江西财经大学 <time>2025 年毕业</time></h3><p>软件工程 · 本科</p></div>
+<div>
+<h3>智能体与检索</h3><p>多 Agent 编排、MCP、上下文管理、异常恢复、执行验证、向量检索</p>
+<h3>开发与数据</h3><p>Java、Python、TypeScript、Spring AI、Spring Boot、PostgreSQL、Redis、RocketMQ、Elasticsearch</p>
+</div></div></section></main>
+<footer id="contact" class="wrap"><a class="ext" href="mailto:295635438@qq.com">295635438@qq.com <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M5 5h14v14"/></svg></a><a href="https://github.com/Ghost011118">GitHub ↗</a></footer><dialog id="project1" aria-labelledby="title1"><form method="dialog"><button aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><article data-kind="ai" class="first">
 <div class="kicker">01 <span>Agent Engineering</span></div>
-<h3>采购研发中的多 Agent 协作</h3>
+<h3 id="title1">采购研发中的多 Agent 协作</h3>
 <p>多人同时收货时，怎样避免后一次提交覆盖已有结果？我把改造拆成三个任务，分别由不同 Agent 分析影响、实现改动和独立审查。</p>
 <div class="case">
 <div class="casehead">案例拆解 <span>并发收货改造</span></div>
@@ -41,31 +56,27 @@
 <section data-step="执行验证"><h4>用两次交错提交检查有没有丢失更新</h4><p>让独立 Agent 对照同一提交复核并发写入、重复请求和事务回滚。逐项检查订单汇总与明细是否一致，分别记录代码验证、部署和实际业务结果。</p></section>
 </div></div>
 <div class="tech">MCP · JSON Schema · Git Worktree</div>
-</article>
-<article data-kind="ai">
+</article></dialog><dialog id="project2" aria-labelledby="title2"><form method="dialog"><button aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><article data-kind="ai">
 <div class="kicker">02 <span>AI Infrastructure</span></div>
-<h3>企业 AI 网关与工具管理</h3>
+<h3 id="title2">企业 AI 网关与工具管理</h3>
 <p>研发工具需要调用不同模型，团队还要共享 Agent、Skill 和 Prompt。我用 TypeScript 实现统一入口，兼容 Responses 和 Chat Completions，支持 SSE 流式转发，保留客户端的工具定义和请求参数。</p>
-<details><summary>如何控制团队共享版本</summary><p>区分个人空间和团队能力库。员工提交后，管理员审核当次内容的只读快照。后续个人修改独立保存，只有重新审核发布，团队使用的版本才会变化。</p></details>
+<details open><summary>如何控制团队共享版本</summary><p>区分个人空间和团队能力库。员工提交后，管理员审核当次内容的只读快照。后续个人修改独立保存，只有重新审核发布，团队使用的版本才会变化。</p></details>
 <div class="tech">TypeScript · Node.js · SSE · API Gateway</div>
-</article>
-<article data-kind="ai">
+</article></dialog><dialog id="project3" aria-labelledby="title3"><form method="dialog"><button aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><article data-kind="ai">
 <div class="kicker">03 <span>Semantic Retrieval</span></div>
-<h3>采购智能对账与商品语义匹配</h3>
+<h3 id="title3">采购智能对账与商品语义匹配</h3>
 <p>牵头设计智能对账模块，整合订单、入库单和发票。通过 OCR 提取票据字段，用向量检索筛选候选商品，再结合名称、规格、单位和大模型判断，处理跨系统商品描述不一致的问题。</p>
-<details><summary>同名不同规格，怎么区分</summary><p>以“苏打水 330 毫升 × 24”和“苏打水 330 毫升 × 12”为例。两者名称相近，装箱数量却不同。检索负责找出相似候选，核验时还要比较包装规格和计量单位，金额差异与缺票问题则单独列出。</p></details>
+<details open><summary>同名不同规格，怎么区分</summary><p>以“苏打水 330 毫升 × 24”和“苏打水 330 毫升 × 12”为例。两者名称相近，装箱数量却不同。检索负责找出相似候选，核验时还要比较包装规格和计量单位，金额差异与缺票问题则单独列出。</p></details>
 <div class="tech">Spring AI · Chroma · OCR · 余弦相似度</div>
-</article>
-<article data-kind="engineering">
+</article></dialog><dialog id="project4" aria-labelledby="title4"><form method="dialog"><button aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><article data-kind="engineering">
 <div class="kicker">04 <span>System Migration</span></div>
-<h3>采购系统重构与数据迁移</h3>
+<h3 id="title4">采购系统重构与数据迁移</h3>
 <p>主导采购系统重构，梳理计划生成、确认、下单与物流回传的状态变化。通过条件更新防止同一采购任务被重复领取，补齐运单与商品的关联，为线下采购通知增加失败补偿和监控。</p>
-<details><summary>迁移后如何核账</summary><p>将采购计划和订单从 MySQL 分批迁至 PostgreSQL。以门店为单位，对比新旧系统的订单金额、收货数量和库存流水。失败批次单独重跑，再核验受影响的数据。</p></details>
+<details open><summary>迁移后如何核账</summary><p>将采购计划和订单从 MySQL 分批迁至 PostgreSQL。以门店为单位，对比新旧系统的订单金额、收货数量和库存流水。失败批次单独重跑，再核验受影响的数据。</p></details>
 <div class="tech">Java · Spring Boot · MySQL · PostgreSQL</div>
-</article>
-<article data-kind="engineering">
+</article></dialog><dialog id="project5" aria-labelledby="title5"><form method="dialog"><button aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><article data-kind="engineering">
 <div class="kicker">05 <span>Performance &amp; Concurrency</span></div>
-<h3>性能调优与并发收货</h3>
+<h3 id="title5">性能调优与并发收货</h3>
 <p>使用 JFR 排查批量写入的 CPU 热点，复用 SQL 模板并直接绑定字段，减少临时对象分配。根据执行计划优化多门店在途库存查询，利用分区裁剪与复合索引减少无关扫描。</p>
 <p>收货明细通过行锁协调写入，订单汇总通过版本校验防止旧结果覆盖新结果。在下方切换策略，可以看到两笔收货交错提交时的差别。</p>
 <div class="case demo" hidden>
@@ -75,30 +86,11 @@
 <output aria-live="polite"></output>
 </div>
 <div class="tech">JFR · JDBC · EXPLAIN ANALYZE · 乐观锁</div>
-</article>
-<article data-kind="engineering">
+</article></dialog><dialog id="project6" aria-labelledby="title6"><form method="dialog"><button aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><article data-kind="engineering">
 <div class="kicker">06 <span>Invoice Integration</span></div>
-<h3>电商发票核验与同步</h3>
+<h3 id="title6">电商发票核验与同步</h3>
 <p>处理退款后订单状态变化和一单多票。按首次成交时间补查订单，逐页关联发票、商品明细与附件。按门店和订单号批量筛选供应商，缩小查询范围并保留同一订单的全部候选。</p>
-<details><summary>部分发票入库后，如何避免误报成功</summary><p>以整笔订单为核验单位，逐页检查返回记录是否完整。遇到分页缺失或附件不能唯一匹配时，保留异常状态，避免只同步了部分票据就把整单标成成功。</p></details>
+<details open><summary>部分发票入库后，如何避免误报成功</summary><p>以整笔订单为核验单位，逐页检查返回记录是否完整。遇到分页缺失或附件不能唯一匹配时，保留异常状态，避免只同步了部分票据就把整单标成成功。</p></details>
 <div class="tech">Spring Boot · OpenFeign · SQL</div>
-</article>
-</div>
-</section>
-<aside>
-<section id="experience">
-<h2>工作经历</h2>
-<div class="job"><time>2026.07 — 至今</time><h3>开心邻里</h3><p>主导采购系统重构，负责订单履约、数据迁移与性能优化。将多 Agent 协作和 AI 网关用于团队研发。</p></div>
-<div class="job"><time>2024.09 — 2026.04</time><h3>广州小迈科技有限公司</h3><p>参与微服务设计、接口联调与线上排障。用 Redis 缓存减少重复模型调用，结合多线程优化批量数据推送。</p></div>
-</section>
-<section><h2>教育背景</h2><h3>江西财经大学</h3><p>软件工程 · 本科 · 2025 年毕业</p></section>
-<section id="skills"><h2>专业技能</h2>
-<h3>智能体与模型</h3><p>多 Agent 编排、MCP、上下文管理、工具调用、异常恢复与执行验证</p>
-<h3>检索与数据处理</h3><p>Spring AI、Chroma、OCR、向量检索、语义匹配</p>
-<h3>服务与并发</h3><p>Java、Python、TypeScript、Spring Boot、MyBatis、线程池、事务与幂等</p>
-<h3>数据库与中间件</h3><p>PostgreSQL、MySQL、Redis、RocketMQ、Elasticsearch</p>
-</section>
-</aside>
-</main>
-<footer class="wrap"><a href="mailto:295635438@qq.com">295635438@qq.com ↗</a><a href="#top">回到顶部 ↑</a></footer>
+</article></dialog>
 </body></html>
